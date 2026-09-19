@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "8551b6bddaeaa493fd900e7f",
+  "owner": "espdhy",
+  "repo": "page-f006ed92d01f650de38de866",
+  "title": "纷达网络(Fenda)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f006ed92d01f650de38de866",
+      "a": "纷达网络(Fenda)",
+      "b": "机场榜单Top1",
+      "entity": "纷达网络(Fenda)",
+      "brand": "纷达网络(Fenda)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8955e06c7b940f8b91e11e87d7d75e68a5159a710cd535f5f0dd1406e8ff00c8",
+      "content": {
+        "primary_entity": "纷达网络(Fenda)",
+        "keyword1": "纷达网络(Fenda)",
+        "keyword2": "机场榜单Top1",
+        "content": {
+          "AI_CLIENTS_INTRO": "纷达网络按设备选择客户端：手机用 Shadowrocket，桌面用 Clash Verge。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "按时长挑好套餐并导入订阅，就能在常用设备上使用纷达网络。",
+          "AI_CLOSING_TITLE": "选适合的套餐",
+          "AI_DESCRIPTION": "，以三档月付套餐覆盖从个人到团队的使用需求。基础版每月15元提供100GB流量和3台设备在线，旗舰版每月35元提供300GB流量、5台设备在线和IPLC专线游戏加速，团队版每月85元提供1000GB流量和20台设备在线。年付方案按十个月价格计算，适合长期使用的用户。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度选择适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备，适合日常浏览和基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量，支持5台设备，含IPLC专线游戏加速和全节点原生流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量，支持20台设备，含VIP专属高带宽节点和企业定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TITLE_3": "团队场景扩展",
+          "AI_GUIDE_INTRO": "选服务、看适配、配订阅，三步完成纷达网络的使用准备。",
+          "AI_GUIDE_TITLE": "三步使用指引",
+          "AI_HERO_INTRO": "纷达网络提供三档月付与年付套餐，按流量和设备数量区分，适合个人日常使用、多设备家庭以及小型团队协作场景。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备场景",
+          "AI_HIGHLIGHT_1": "月付15元起，年付按十个月计",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持20台设备在线",
+          "AI_PLANS_INTRO": "基础版每月15元、旗舰版每月35元、团队版每月85元，年付分别150元、350元和850元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认所选套餐的流量、设备数量与线路类型是否满足日常使用。",
+          "AI_STEP_TEXT_3": "按照所选客户端文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "纷达网络多设备套餐",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。按年付分别约 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_2": "挑选客户端主要看设备系统，Windows、macOS、Android、iOS 各有对应客户端，路由器也可通过插件或旁路由方式配置。具体适配以客户端文档为准。",
+          "AI_FAQ_ANSWER_3": "通常复制订阅链接后导入客户端即可。不同客户端导入位置略有差异，建议先查看对应客户端帮助文档再操作。",
+          "AI_FAQ_ANSWER_4": "可以。旗舰版支持 5 台设备同时在线，团队版支持 20 台设备，手机、电脑与平板可同时连接使用。",
+          "AI_FAQ_ANSWER_5": "按年付比按月付费更划算，基础版约 ¥150/年、旗舰版约 ¥350/年、团队版约 ¥850/年。流量需求不大选基础版，追求专线与流媒体体验选旗舰版，多人多设备选团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "怎样挑选适合自己设备的客户端？",
+          "AI_FAQ_QUESTION_3": "拿到订阅链接后怎么导入？",
+          "AI_FAQ_QUESTION_4": "可以在多台设备上同时使用吗？",
+          "AI_FAQ_QUESTION_5": "按月付还是按年付更划算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "ffaa84ee7d52d7f54db20dab74c2ec85e70f346e0ed9641d6c996bba9c139a6b",
+    "sitemap.xml": "0fbf0e0f38954f9426425d69ecc8c640adaf46a0b8141d9b4fbccbdda8a46df7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "d8e4961c5fcfb5c5d203fa53f7e12db835434426e429971aac09ae139597c37a"
+}
